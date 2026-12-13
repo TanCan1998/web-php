@@ -29,3 +29,6 @@
 *.woff binary
 *.mp3 binary
 *.pptx binary
+
+# Upstream IFmiss/music plugin.
+/TaylorSwift/js/music.js linguist-vendored=true

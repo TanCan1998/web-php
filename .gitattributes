@@ -1,2 +1,31 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+*.php diff=php
+/TaylorSwift/css/animate.css linguist-vendored=true
+/TaylorSwift/css/awesomplete.css linguist-vendored=true
+/TaylorSwift/css/bootstrap-float-label.css linguist-vendored=true
+/TaylorSwift/css/bootstrap.min.css linguist-vendored=true
+/TaylorSwift/fonts/font/icomoon.svg linguist-vendored=true
+/TaylorSwift/fonts/icomoon.svg linguist-vendored=true
+/TaylorSwift/js/awesomplete.js linguist-vendored=true
+/TaylorSwift/js/bootstrap-float-label.js linguist-vendored=true
+/TaylorSwift/js/bootstrap.min.js linguist-vendored=true
+/TaylorSwift/js/canvas-nest.min.js linguist-vendored=true
+/TaylorSwift/js/html5shiv.min.js linguist-vendored=true
+/TaylorSwift/js/jPicture.min.js linguist-vendored=true
+/TaylorSwift/js/jquery-*.min.js linguist-vendored=true
+/TaylorSwift/js/jquery.min.js linguist-vendored=true
+/TaylorSwift/js/swiper.min.js linguist-vendored=true
+/TaylorSwift/js/wow.min.js linguist-vendored=true
+
+*.png binary
+*.gif binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.eot binary
+*.ttf binary
+*.woff binary
+*.mp3 binary
+*.pptx binary
